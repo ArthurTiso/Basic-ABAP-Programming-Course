@@ -21,6 +21,26 @@ No final, dá pra abrir a tela, listar os voos, editar o preço de um deles e ve
 
 ABAP, Core Data Services (CDS), modelo RAP (Behavior Definitions, validações, Service Definition/Binding), OData V4, Fiori Elements, ABAP SQL.
 
+## Exercícios em execução
+
+Saída de alguns exercícios de console. As imagens **não foram tiradas em um sistema SAP**: o código foi executado fora dele, com o transpilador open source [abaplint](https://github.com/abaplint/transpiler) (ABAP para JavaScript) e um banco SQLite carregado com os dados de voos do [gerador público da SAP](https://github.com/SAP-samples/abap-platform-refscen-flight). O visual do console é ilustrativo.
+
+**Classe local, construtor e tabela interna** ([`zcl_1693_itab`](src/zcl_1693_itab.clas.locals_imp.abap)). Para rodar no transpilador, a expressão de caminho `\_Airline-Name` foi trocada por um JOIN equivalente.
+
+![Saída da classe zcl_1693_itab](docs/prints/zcl_1693_itab.png)
+
+**ABAP SQL e `sy-subrc`** ([`zcl_1693_testes_selectsql`](src/zcl_1693_testes_selectsql.clas.abap))
+
+![Saída da classe zcl_1693_testes_selectsql](docs/prints/zcl_1693_testes_selectsql.png)
+
+**Estruturas: atribuição direta e `CORRESPONDING`** ([`zcl_1693_workando_structures`](src/zcl_1693_workando_structures.clas.abap))
+
+![Saída da classe zcl_1693_workando_structures](docs/prints/zcl_1693_workando_structures.png)
+
+**Simulação de empréstimo** ([`zcl_1693_debug`](src/zcl_1693_debug.clas.abap))
+
+![Saída da classe zcl_1693_debug](docs/prints/zcl_1693_debug.png)
+
 ## Um detalhe importante
 
-O projeto foi feito dentro do ambiente de treinamento da própria SAP, então não é algo que roda fora dali — o repositório serve como registro do que foi construído durante o curso, versionado com abapGit.
+O projeto foi feito dentro do ambiente de treinamento da própria SAP, então o projeto final (RAP e Fiori) não é algo que roda fora dali — o repositório serve como registro do que foi construído durante o curso, versionado com abapGit.
