@@ -41,6 +41,6 @@ Saída de alguns exercícios de console. As imagens **não foram tiradas em um s
 
 ![Saída da classe zcl_1693_debug](docs/prints/zcl_1693_debug.png)
 
-## Um detalhe importante
+**Prints**
 
 O projeto foi feito dentro do ambiente de treinamento da própria SAP, então o projeto final (RAP e Fiori) não é algo que roda fora dali — o repositório serve como registro do que foi construído durante o curso, versionado com abapGit.
